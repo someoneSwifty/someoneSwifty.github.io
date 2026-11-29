@@ -69,7 +69,7 @@ header{
   margin-top:24px;display:grid;grid-template-columns:repeat(6,1fr);gap:10px;max-width:520px;
 }
 .dock a{text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
-.dock img{width:100%;max-width:68px;aspect-ratio:1;border-radius:22.5%;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 10px rgba(0,0,0,.12)}
+.dock img{width:100%;max-width:68px;height:auto;aspect-ratio:1;object-fit:cover;border-radius:22.5%;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 3px 10px rgba(0,0,0,.12)}
 .dock .soon img{opacity:.55;filter:saturate(.6)}
 @media (max-width:359px){ .dock span{display:none} .dock{gap:8px} }
 .dock span{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
